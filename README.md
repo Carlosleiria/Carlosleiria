@@ -1,33 +1,34 @@
 # Olá, eu sou o Carlos Eduardo Leiria Silva 👋
 
-Sou um profissional com mais de 20 anos de experiência na área de TI e Telecom, unindo uma sólida bagagem em infraestrutura de redes/sistemas com o desenvolvimento de soluções lógicas e automatizadas. 
+Trabalho com TI e Telecom desde 1999: help desk, service desk N2, suporte em campo e supervisão de equipes.
 
-Atualmente, foco meus estudos e projetos em desenvolvimento backend, automação de processos corporativos e arquitetura de sistemas baseados em ambientes de alta disponibilidade.
+Hoje tenho minha própria empresa, a Assertiva Assessoria Telecom, e desenvolvo projetos de automação de atendimento e sistemas para comércio, com apoio de IA.
+
+---
+
+### 📈 Projetos
+
+* 🛍️ **[Pano Fino](https://github.com/Carlosleiria/pano-fino)** (C++, em desenvolvimento): sistema de caixa e estoque para loja de roupas, com níveis de acesso, vendas, devoluções e auditoria.
+* 🤖 **[Automação de Atendimento](https://github.com/Carlosleiria/automacao-atendimento-php)** (PHP, estudo): menu de triagem que direciona o cliente para financeiro, suporte ou comercial e responde em JSON.
 
 ---
 
 ### 🛠️ Tecnologias e Competências
 
-* **Backend & Lógica:** PHP, Desenvolvimento Estruturado, APIs e Integrações (Webhooks).
-* **Infraestrutura & Redes:** Administração de Sistemas Linux (ambientes Mint/Ubuntu), Configuração de Servidores, Redes de Computadores e Telecomunicações.
-* **Bancos de Dados:** Estruturação e modelagem de consultas (SQL).
-* **Metodologias:** Gerenciamento de incidentes, análise de fluxos de suporte e conformidade com metas de SLA.
+* **Programação:** PHP, Python e C++
+* **Infraestrutura e redes:** Linux (Mint e Ubuntu), Windows Server, redes e telecomunicações
+* **Banco de dados:** SQL
+* **Suporte e gestão:** gestão de chamados, SLA, Scrum, supervisão de equipes internas e de campo
 
 ---
 
-### 📈 Projetos em Destaque
+### 🎯 O que procuro
 
-* 🤖 **[Automação de Atendimento com PHP](https://github.com/Carlosleiria/automacao-atendimento-php):** Sistema inteligente de triagem e direcionamento de chamados baseado em opções dinâmicas, controle de fluxos de suporte e formatação estruturada de respostas em JSON para integração com canais de comunicação.
-
----
-
-### 🎯 Objetivos Profissionais
-
-Desenvolver soluções escaláveis de backend que otimizem a rotina de infraestrutura de empresas, integrando automações eficazes e garantindo a estabilidade e performance de sistemas e servidores.
+Vagas de suporte, supervisão e automação comercial, em Campinas e região.
 
 ---
 
-### 📇 Conecte-se Comigo
+### 📇 Contato
 
-* **LinkedIn:** [linkedin.com/in/carlos-eduardo-leiria-silva-774a8324](https://www.linkedin.com/in/carlos-eduardo-leiria-silva-774a8324)
+* **LinkedIn:** [carlos-eduardo-leiria-silva-774a8324](https://www.linkedin.com/in/carlos-eduardo-leiria-silva-774a8324)
 * **E-mail:** carloseduardoleiriasilva@gmail.com
